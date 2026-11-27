@@ -19,7 +19,7 @@ Windows 10 or 11, 64-bit. English OCR in this version.
 
 ## License
 
-Preview is free. Renaming requires a one-time license from [Gumroad](https://murabyte.gumroad.com/l/scannamer); the key is emailed automatically after checkout and activates up to 3 PCs.
+Preview is free. Renaming requires a one-time license from [Gumroad](https://murabyte.gumroad.com/l/scannamer); the key is emailed automatically after checkout and activates one computer (bound to its Machine ID).
 
 ## Privacy
 
@@ -27,4 +27,4 @@ Your documents never leave your computer. ScanNamer contains no telemetry; the o
 
 ## Support
 
-Message us through Gumroad.
+Message us through Gumroad. To move a license to a new computer, include your Machine ID (shown in the activation dialog).
