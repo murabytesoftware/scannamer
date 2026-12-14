@@ -1,6 +1,8 @@
 # ScanNamer
 
-Rename scanned invoices, receipts and statements from their content - automatically, on your own PC.
+A folder of `scan_001.pdf`, `scan_002.pdf`, `scan_003.pdf` - and no idea which invoice is which. ScanNamer reads each scanned PDF and renames it to what it actually is: date, vendor, invoice number and amount.
+
+**[Get ScanNamer on Gumroad - $12 one-time](https://murabyte.gumroad.com/l/scannamer)** · Windows 10 / 11, 64-bit · runs offline on your own PC
 
 Drop in a folder of files named `scan_001.pdf` or `download (3).pdf` and ScanNamer reads each document, detects the vendor, date, document number and amount, previews a clean filename like `2026-04-18_Acme-Office-Supplies-LLC_Invoice_INV-1048_128.40USD.pdf`, and renames everything in one click. Full undo included.
 
@@ -15,7 +17,7 @@ Get `ScanNamer-x.y.z-win-x64.zip` from the latest release, unzip anywhere, and r
 
 ## Requirements
 
-Windows 10 or 11, 64-bit. English OCR in this version.
+Windows 10 or 11, 64-bit. English OCR.
 
 ## License
 
