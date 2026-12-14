@@ -13,7 +13,7 @@ Drop in a folder of files named `scan_001.pdf` or `download (3).pdf` and ScanNam
 
 ## Download
 
-Get `ScanNamer-x.y.z-win-x64.zip` from the latest release, unzip anywhere, and run `ScanNamer.exe`.
+Get the latest release ZIP from **[Releases](https://github.com/murabytesoftware/scannamer/releases/latest)**, unzip anywhere, and run `ScanNamer.exe`.
 
 ## Requirements
 
